@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: recordatorios-citas
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/citas}
+    username: ${DB_USER:citas}
+    password: ${DB_PASSWORD:citas}
+  jpa:
+    hibernate:
+      ddl-auto: validate   # las tablas las crea Flyway; Hibernate solo comprueba que coincidan con las entidades
+    open-in-view: false
