@@ -7,5 +7,5 @@ spring:
     password: ${DB_PASSWORD:citas}
   jpa:
     hibernate:
-      ddl-auto: validate   # las tablas las crea Flyway; Hibernate solo comprueba que coincidan con las entidades
+      ddl-auto: validate # las tablas las crea Flyway; Hibernate solo comprueba que coincidan con las entidades
     open-in-view: false

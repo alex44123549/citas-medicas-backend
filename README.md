@@ -16,7 +16,26 @@ Solo necesitas Docker:
 docker compose up -d --build
 ```
 
-La API queda en `http://localhost:8080` y PostgreSQL en el puerto `5433`.
+La API queda en `http://localhost:8080`, PostgreSQL en el puerto `5433` y
+pgAdmin en `http://localhost:5050`.
+
+Inicia sesión en pgAdmin con `admin@example.com` y `admin123` (credenciales
+locales de desarrollo; puedes cambiarlas con las variables
+`PGADMIN_DEFAULT_EMAIL` y `PGADMIN_DEFAULT_PASSWORD` o en un archivo `.env`).
+
+Para registrar la base de datos en pgAdmin, selecciona **Add New Server** y
+configura:
+
+| Campo | Valor |
+|---|---|
+| Name | Citas |
+| Host name/address | `db` |
+| Port | `5432` |
+| Maintenance database | `citas` |
+| Username | `citas` |
+| Password | `citas` |
+
+Activa **Save password** si quieres conservar la conexión.
 
 ## Endpoints
 
