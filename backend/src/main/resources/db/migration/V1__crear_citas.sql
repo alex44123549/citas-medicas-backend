@@ -9,3 +9,4 @@ CREATE TABLE citas (
 );
 
 CREATE INDEX idx_citas_fecha_hora ON citas (fecha_hora);
+
