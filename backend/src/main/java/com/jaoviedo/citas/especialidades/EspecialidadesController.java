@@ -1,4 +1,5 @@
 package com.jaoviedo.citas.especialidades;
+
 import java.util.List;
 import org.springframework.web.bind.annotation.*;
 
@@ -7,17 +8,17 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/especialidades")
 public class EspecialidadesController {
 
-    private final EspecialidadRepository repo;
+    private final EspecialidadService repo;
 
-    public EspecialidadesController(EspecialidadRepository repo) {
+    public EspecialidadesController(EspecialidadService repo) {
         this.repo = repo;
     }
 
 
     /** 2) Agenda de un día: GET /citas?fecha=2026-12-10 */
     @GetMapping
-    public List<Especialidad> especialidades() {
-        return repo.findAll();
+    public List<EspecialidadConMedicosResponse> especialidades() {
+        return repo.listarConMedicos();
     }
 
 }

@@ -28,5 +28,10 @@ public class PacienteController {
         return repo.findByIdentificacion(identificacion);
     }
 
+    @GetMapping("/all")
+    public List<Paciente> listarTodos() {
+        return repo.findAll();
+    }
+
     
 }
